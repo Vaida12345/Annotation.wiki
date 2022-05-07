@@ -1,0 +1,1 @@
+Here I declare that the apps I wrote do not collect any data, and nothing leaves your device.
